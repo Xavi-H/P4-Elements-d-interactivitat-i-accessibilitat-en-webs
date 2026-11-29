@@ -21,13 +21,12 @@
       #videoRef
       controls
       preload="none"
-      poster="/imatges/poster-video.webp"
+      poster="/imatges/panteon-400.webp"
       width="640"
       height="360">
       @if (carregat()) {
         <source src="/video/{{ video.nom }}.webm" type="video/webm">
         <source src="/video/{{ video.nom }}.mp4" type="video/mp4">
-        <track kind="captions" src="/video/{{ video.nom }}-ca.vtt" srclang="ca" label="Català" default>
       }
       El teu navegador no admet vídeos HTML5.
     </video>

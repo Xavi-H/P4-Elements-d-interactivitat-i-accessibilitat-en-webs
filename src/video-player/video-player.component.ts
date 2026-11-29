@@ -8,9 +8,9 @@ export class VideoPlayerComponent implements AfterViewInit, OnDestroy {
   // "nom" és el nom base dels fitxers de public/video/
   // Ex: 'hollow-knight' -> hollow-knight.webm, hollow-knight.mp4 i hollow-knight-ca.vtt
   video = {
-    titol: 'Tràiler de Hollow Knight',
-    descripcio: 'Un tast del món d\'insectes de Hallownest.',
-    nom: 'hollow-knight',
+    titol: 'Logros',
+    descripcio: 'Mis logros de Hollow Knight',
+    nom: 'videoHK',
   };
 
   carregat = signal(false); // Mentre sigui false, el video no descarrega res
