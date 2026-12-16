@@ -33,6 +33,11 @@ export class VideoPlayerComponent implements AfterViewInit, OnDestroy {
     this.observer.observe(this.videoRef.nativeElement);
   }
 
+  // Mou el focus del teclat directament al reproductor de vídeo.
+  enfocarVideo() {
+    this.videoRef.nativeElement.focus();
+  }
+
   ngOnDestroy() {
     this.observer?.disconnect();
   }

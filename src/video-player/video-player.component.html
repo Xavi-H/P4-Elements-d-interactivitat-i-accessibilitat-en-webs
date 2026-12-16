@@ -5,6 +5,14 @@
     <h3 class="mb-2 text-lg font-light uppercase tracking-widest text-slate-300">{{ video.titol }}</h3>
     <p class="mb-5 text-sm leading-relaxed text-slate-400">{{ video.descripcio }}</p>
 
+    <button
+      type="button"
+      (click)="enfocarVideo()"
+      class="mb-5 rounded border border-slate-500 px-4 py-2 text-sm text-slate-200 transition hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-200"
+    >
+      Anar al reproductor
+    </button>
+
     <!--
       controls: botons natius de reproducció, volum i pantalla completa
       preload="none": no descarrega res fins que l'usuari prem play
@@ -19,6 +27,7 @@
     -->
     <video
       #videoRef
+      tabindex="0"
       controls
       preload="none"
       poster="/imatges/panteon-400.webp"
