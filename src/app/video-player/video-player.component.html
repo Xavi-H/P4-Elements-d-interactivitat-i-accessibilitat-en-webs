@@ -13,31 +13,18 @@
       Anar al reproductor
     </button>
 
-    <!--
-      controls: botons natius de reproducció, volum i pantalla completa
-      preload="none": no descarrega res fins que l'usuari prem play
-      poster: imatge que es veu abans de reproduir (evita el quadre negre)
-      width/height: reserven l'espai per evitar salts de disseny
-      sense autoplay: l'usuari decideix quan es reprodueix
-
-      Càrrega diferida real: les <source> i el <track> només existeixen quan
-      carregat() és true, és a dir, quan l'IntersectionObserver detecta el vídeo.
-      El navegador prova les fonts en ordre: WebM primer, MP4 com a alternativa segura.
-      El <track> afegeix subtítols en català (fitxer .vtt).
-    -->
     <video
       #videoRef
       tabindex="0"
       aria-labelledby="titol-video"
       controls
-      preload="none"
+      preload="metadata"
       poster="/imatges/panteon-400.webp"
       width="640"
-      height="360">
-      @if (carregat()) {
-        <source src="/video/{{ video.nom }}.webm" type="video/webm">
-        <source src="/video/{{ video.nom }}.mp4" type="video/mp4">
-      }
+      height="360"
+    >
+      <source src="/video/videoHK.mp4" type="video/mp4">
+      <source src="/video/videoHK.webm" type="video/webm">
       El teu navegador no admet vídeos HTML5.
     </video>
   </article>
