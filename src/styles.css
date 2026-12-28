@@ -1,3 +1,15 @@
-/* You can add global styles to this file, and also import other style files */
-
 @import 'tailwindcss';
+
+
+/* Indicador de focus visible per a la navegació amb teclat (WCAG). */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+audio:focus-visible,
+video:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid #ffd54a;
+  outline-offset: 3px;
+}

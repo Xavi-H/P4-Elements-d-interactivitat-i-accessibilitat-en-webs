@@ -2,7 +2,7 @@
   <h2 class="mb-10 text-center text-2xl font-light uppercase tracking-[0.25em] text-slate-300 drop-shadow-[0_0_8px_rgba(186,214,255,0.35)]">Vídeo</h2>
 
   <article class="reproductor mx-auto max-w-3xl rounded-lg border border-slate-700/60 bg-zinc-950 p-6 text-center">
-    <h3 class="mb-2 text-lg font-light uppercase tracking-widest text-slate-300">{{ video.titol }}</h3>
+    <h3 id="titol-video" class="mb-2 text-lg font-light uppercase tracking-widest text-slate-300">{{ video.titol }}</h3>
     <p class="mb-5 text-sm leading-relaxed text-slate-400">{{ video.descripcio }}</p>
 
     <button
@@ -28,6 +28,7 @@
     <video
       #videoRef
       tabindex="0"
+      aria-labelledby="titol-video"
       controls
       preload="none"
       poster="/imatges/panteon-400.webp"

@@ -6,7 +6,7 @@
 
     <!-- Bloque sense spoilers -->
     <article class="rounded-lg border border-slate-700/60 bg-zinc-950 p-6 shadow-lg shadow-black/60 sm:p-8">
-      <h3 class="mb-4 text-sm uppercase tracking-[0.3em] text-slate-500">Sense spoilers</h3>
+      <h3 class="mb-4 text-sm uppercase tracking-[0.3em] text-slate-400">Sense spoilers</h3>
       @for (paragraf of historiaSenseSpoilers; track $index) {
         <p class="mb-4 text-sm leading-relaxed text-slate-400 last:mb-0 sm:text-base">{{ paragraf }}</p>
       }
@@ -21,14 +21,14 @@
         {{ mostraSpoilers() ? 'Amaga els spoilers' : 'Mostra la història amb spoilers' }}
       </button>
       @if (!mostraSpoilers()) {
-        <p class="mt-3 text-xs text-slate-600">Atenció: revela detalls importants de la trama.</p>
+        <p class="mt-3 text-xs text-slate-400">Atenció: revela detalls importants de la trama.</p>
       }
     </div>
 
     <!-- Bloque amb spoilers (nomes es pinta si está desplegat) -->
     @if (mostraSpoilers()) {
       <article class="mt-8 rounded-lg border border-red-900/40 bg-zinc-950 p-6 shadow-lg shadow-black/60 sm:p-8">
-        <h3 class="mb-4 text-sm uppercase tracking-[0.3em] text-red-400/70">Amb spoilers</h3>
+        <h3 class="mb-4 text-sm uppercase tracking-[0.3em] text-red-300">Amb spoilers</h3>
         @for (paragraf of historiaAmbSpoilers; track $index) {
           <p class="mb-4 text-sm leading-relaxed text-slate-400 last:mb-0 sm:text-base">{{ paragraf }}</p>
         }
